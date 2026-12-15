@@ -24,6 +24,8 @@ My goal is to become a Senior Full-Stack Developer. I'm continuously learning an
 - [Barbershop Website](https://github.com/jonathan3385/barbershop-website)
 - [Basic Website Project](https://github.com/jonathan3385/Basic-Website-Project)
 - [JavaScript Learning](https://github.com/jonathan3385/JS-Learning-Dec2026)
+- [Outdoor Living Website](https://github.com/jonathan3385/Outdoor-Living-Website.)
+- [Patriot Grounds Coffee](https://github.com/jonathan3385/Patriot-Grounds-Coffee)
 
 ## Live Portfolio
 
