@@ -1,250 +1,326 @@
-
 /* GENERAL SETTINGS */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #0f172a;
-    color: #f8fafc;
-    line-height: 1.7;
+  font-family: Arial, sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+  line-height: 1.7;
 }
 
 /* NAVIGATION */
 header {
-    background-color: #111c32;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    border-bottom: 1px solid #26364f;
+  background-color: #111c32;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #26364f;
 }
 
 nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
 }
 
-nav h2 {
-    color: #38bdf8;
-    margin: 0;
+.brand {
+  color: #38bdf8;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
 }
 
 nav ul {
-    display: flex;
-    gap: 25px;
-    list-style: none;
+  display: flex;
+  gap: 25px;
+  list-style: none;
 }
 
 nav a {
-    color: #f8fafc;
-    text-decoration: none;
-    transition: color 0.3s;
+  color: #f8fafc;
+  text-decoration: none;
+  transition: color 0.3s;
 }
 
 nav a:hover {
-    color: #38bdf8;
+  color: #38bdf8;
 }
 
 /* SECTIONS */
 section {
-    padding: 90px 8%;
-    scroll-margin-top: 80px;
+  padding: 90px 8%;
+  scroll-margin-top: 80px;
 }
 
 section h2 {
-    color: #38bdf8;
-    font-size: 2rem;
-    margin-bottom: 25px;
+  color: #38bdf8;
+  font-size: 2rem;
+  margin-bottom: 25px;
 }
 
 section p {
-    max-width: 750px;
-    margin-bottom: 18px;
+  max-width: 750px;
+  margin-bottom: 18px;
 }
 
 /* HOME SECTION */
 #home {
-    min-height: 80vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
 }
 
 .intro {
-    color: #38bdf8;
-    letter-spacing: 3px;
-    font-weight: bold;
+  color: #38bdf8;
+  letter-spacing: 3px;
+  font-weight: bold;
 }
 
 #home h1 {
-    font-size: 3.5rem;
-    line-height: 1.2;
-    margin-bottom: 20px;
+  font-size: 3.5rem;
+  line-height: 1.2;
+  margin-bottom: 20px;
 }
 
 #home h1 span {
-    color: #38bdf8;
+  color: #38bdf8;
 }
 
 #home h2 {
-    color: #cbd5e1;
-    font-size: 1.5rem;
+  color: #cbd5e1;
+  font-size: 1.5rem;
 }
 
 /* BUTTONS */
 .hero-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
 }
 
 .button {
-    display: inline-block;
-    background-color: #38bdf8;
-    color: #0f172a;
-    padding: 12px 24px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: bold;
-    transition: 0.3s;
+  display: inline-block;
+  background-color: #38bdf8;
+  color: #0f172a;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
 }
 
 .button:hover {
-    background-color: #7dd3fc;
-    transform: translateY(-3px);
+  background-color: #7dd3fc;
+  transform: translateY(-3px);
 }
 
 .button-outline {
-    background-color: transparent;
-    border: 1px solid #38bdf8;
-    color: #38bdf8;
+  background-color: transparent;
+  border: 1px solid #38bdf8;
+  color: #38bdf8;
 }
 
 .button-outline:hover {
-    background-color: #38bdf8;
-    color: #0f172a;
+  background-color: #38bdf8;
+  color: #0f172a;
 }
 
 /* SKILLS */
 .skills-container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
 }
 
 .skill {
-    flex: 1 1 200px;
-    background-color: #1e293b;
-    padding: 25px;
-    border: 1px solid #334155;
-    border-radius: 10px;
-    transition: 0.3s;
+  flex: 1 1 200px;
+  background-color: #1e293b;
+  padding: 25px;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  transition: 0.3s;
 }
 
 .skill:hover {
-    transform: translateY(-5px);
-    border-color: #38bdf8;
+  transform: translateY(-5px);
+  border-color: #38bdf8;
 }
 
 .skill h3 {
-    color: #38bdf8;
-    margin-bottom: 15px;
+  color: #38bdf8;
+  margin-bottom: 15px;
 }
 
 .skill ul {
-    padding-left: 20px;
+  padding-left: 20px;
 }
 
 /* PROJECTS */
 .projects-container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
 }
 
 .project-card {
-    flex: 1 1 280px;
-    background-color: #1e293b;
-    padding: 25px;
-    border: 1px solid #334155;
-    border-radius: 10px;
-    transition: 0.3s;
+  flex: 1 1 280px;
+  background-color: #1e293b;
+  padding: 25px;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  transition: 0.3s;
 }
 
 .project-card:hover {
-    transform: translateY(-5px);
-    border-color: #38bdf8;
+  transform: translateY(-5px);
+  border-color: #38bdf8;
 }
 
 .project-card h3 {
-    color: #f8fafc;
-    margin-bottom: 15px;
+  color: #f8fafc;
+  margin-bottom: 15px;
 }
 
 .project-card p {
-    color: #cbd5e1;
+  color: #cbd5e1;
 }
 
 .project-card a {
-    display: inline-block;
-    color: #38bdf8;
-    text-decoration: none;
-    font-weight: bold;
-    margin-top: 10px;
+  display: inline-block;
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 10px;
 }
 
 .project-card a:hover {
-    color: #7dd3fc;
+  color: #7dd3fc;
 }
 
 /* CONTACT */
 #contact {
-    background-color: #111c32;
+  background-color: #111c32;
 }
 
 /* FOOTER */
 footer {
-    text-align: center;
-    padding: 25px;
-    background-color: #0b1220;
-    color: #94a3b8;
+  text-align: center;
+  padding: 25px;
+  background-color: #0b1220;
+  color: #94a3b8;
 }
 
-/* MOBILE RESPONSIVENESS */
+/* Responsive layout for tablets and phones */
 @media (max-width: 700px) {
-    nav {
-        flex-direction: column;
-        gap: 15px;
-    }
+  nav {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
 
-    nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
+  nav ul {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0;
+  }
 
-    #home h1 {
-        font-size: 2.4rem;
-    }
+  section {
+    padding: 40px 15px;
+  }
 
-    #home h2 {
-        font-size: 1.2rem;
-    }
+  .skills-container,
+  .projects-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
 
-    section {
-        padding: 65px 7%;
-    }
+  .skill-card,
+  .project-card {
+    width: 100%;
+    box-sizing: border-box;
+  }
 
-    .hero-buttons {
-        flex-direction: column;
-        align-items: flex-start;
-    }
+  h1 {
+    font-size: 2rem;
+  }
+
+  .btn {
+    display: inline-block;
+    margin: 8px 4px;
+  }
+}
+/* Accessibility: Skip link */
+.skip-link {
+  position: absolute;
+  top: -50px;
+  left: 10px;
+  background: #38bdf8;
+  color: #0f172a;
+  padding: 10px 15px;
+  z-index: 1000;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+/* Visible keyboard focus */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #38bdf8;
+  outline-offset: 4px;
+}
+/* Accessibility: Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+/* Project card interaction */
+.project-card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.15);
+}
+
+.project-card:focus-within {
+  outline: 2px solid #38bdf8;
+  outline-offset: 4px;
+}
+/* Keep navigation links the same color */
+nav a,
+nav a:visited {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+nav a:active {
+  color: #38bdf8;
 }
